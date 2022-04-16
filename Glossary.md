@@ -16,4 +16,16 @@
 * quick ratio excludes inventory from assets and long term debt from liabilities. Quick ratio lower than 1.0 is a warning sign as it indicates liabilities exceed current assets.
 
 ### Solvency
+* A company's ability to meet its debt obligations on ongoing basis. Calculates long-term debt in relation to its assets or equity.
 
+* We will use the debt-to-equity (D/E) ratio to calculate long-term sustainability. D/E measures debt against stockholders' equity. Lower D/E ratio means company's operations are being financed by shareholders rather than creditors. This can be seen as a plus since shareholders don't charge interest. 
+
+* Downward trend in the D/E ratio is generally a good indicator the company is on solid financial ground.
+
+### Efficiency
+* I will use Operating margin to measure efficiency. This metric considers company's basic operational profit margin after deducting the variable costs of producing and marketing the company's products or services. Indicates if company can manage control costs.
+
+### Profitability
+* I will use net margin to measure a company's profitability, which is the net profits to total revenues. 
+
+* A larger net margin, especially compared to industry peers means a greater of financial safety.
