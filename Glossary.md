@@ -13,6 +13,10 @@
 
 * Can be measured using current ratio and quick ratio(acid test) 
 
+* Current ratio: Current assets / Current Liabilities
+
+* Quick ratio: (Cash + Accounts Receivables + Marketable Securities) / Current Liabilities
+
 * quick ratio excludes inventory from assets and long term debt from liabilities. Quick ratio lower than 1.0 is a warning sign as it indicates liabilities exceed current assets.
 
 ### Solvency
